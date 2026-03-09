@@ -1,0 +1,7 @@
+{
+  "functions": {
+    "api/snippet.js": {
+      "maxDuration": 30
+    }
+  }
+}

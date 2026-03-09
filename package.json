@@ -1,0 +1,9 @@
+{
+  "name": "channel-snippet-server",
+  "version": "1.0.0",
+  "description": "Channel Talk Snippet Server - 매크로 자동 추천",
+  "type": "module",
+  "engines": {
+    "node": ">=18"
+  }
+}
